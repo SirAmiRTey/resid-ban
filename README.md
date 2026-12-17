@@ -1,3 +1,6 @@
+> **ResidBan (رسیدبان)** — Modern WooCommerce BACS card-to-card checkout UX, secure receipt image/PDF sanitization (GD pixel re-encoding & PDF payload guard), and automated Telegram alerts via Action Scheduler or an SSRF-hardened Cloudflare Worker relay.  
+> **Case Study & Architecture:** [siramirtey.ir/projects/resid-ban](https://siramirtey.ir/projects/resid-ban) · **License:** GPL-2.0-or-later
+
 <div dir="rtl" align="right">
 
 # رسیدبان (ResidBan)
