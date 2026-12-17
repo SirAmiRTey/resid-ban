@@ -1,0 +1,203 @@
+/**
+ * ResidBan — WooCommerce Order Metabox Styles (HPOS & Classic)
+ * Strict token-only color compliance (zero raw hex/rgb/oklch literals).
+ *
+ * @package SirAmirTey\ResidBan
+ */
+
+.rb-metabox-wrap {
+	direction: rtl;
+	text-align: right;
+	font-family: var(--rb-font-sans);
+	font-size: 13px;
+	line-height: 1.6;
+	color: var(--rb-color-text-secondary);
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.rb-metabox-wrap [hidden] {
+	display: none !important;
+}
+
+.rb-metabox-wrap .rb-num {
+	font-variant-numeric: tabular-nums;
+}
+
+.rb-metabox-section {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.rb-metabox-heading {
+	font-size: 12.5px;
+	font-weight: 700;
+	color: var(--rb-color-text-primary);
+}
+
+.rb-metabox-divider {
+	border: 0;
+	border-top: 1px solid var(--rb-color-border-subtle);
+	margin: 2px 0;
+}
+
+.rb-metabox-receipt {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding: 10px;
+	border-radius: var(--rb-radius-sm);
+	border: 1px solid var(--rb-color-border-subtle);
+	background-color: var(--rb-color-bg-canvas);
+}
+
+.rb-metabox-thumb-link {
+	display: block;
+	border-radius: var(--rb-radius-sm);
+	overflow: hidden;
+	border: 1px solid var(--rb-color-border-subtle);
+	background-color: var(--rb-color-bg-surface);
+}
+
+.rb-metabox-thumb {
+	display: block;
+	width: 100%;
+	max-height: 220px;
+	object-fit: cover;
+}
+
+.rb-metabox-file-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 8px 10px;
+	border-radius: var(--rb-radius-sm);
+	border: 1px solid var(--rb-color-accent-border);
+	background-color: var(--rb-color-accent-subtle);
+	color: var(--rb-color-accent-text);
+	text-decoration: none;
+	font-size: 12px;
+	font-weight: 600;
+	word-break: break-all;
+}
+
+.rb-metabox-file-pill:hover {
+	background-color: var(--rb-color-bg-surface);
+}
+
+.rb-metabox-meta-row {
+	margin: 0;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	font-size: 12px;
+	color: var(--rb-color-text-secondary);
+}
+
+.rb-metabox-meta-row code {
+	font-family: var(--rb-font-mono);
+	background-color: var(--rb-color-bg-surface);
+	border: 1px solid var(--rb-color-border-subtle);
+	border-radius: 4px;
+	padding: 1px 6px;
+	color: var(--rb-color-text-primary);
+}
+
+.rb-metabox-empty {
+	font-size: 12px;
+	color: var(--rb-color-text-muted);
+	margin: 0;
+}
+
+.rb-metabox-actions {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.rb-metabox-wrap .rb-metabox-approve-btn,
+.rb-metabox-wrap .rb-metabox-resend-btn {
+	width: 100%;
+	text-align: center;
+	justify-content: center;
+}
+
+.rb-metabox-badges {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+.rb-metabox-badge {
+	display: inline-flex;
+	align-items: center;
+	padding: 2px 8px;
+	border-radius: var(--rb-radius-pill);
+	font-size: 11px;
+	font-weight: 700;
+	border: 1px solid var(--rb-color-border-default);
+	background-color: var(--rb-color-bg-surface-alt);
+	color: var(--rb-color-text-secondary);
+	font-variant-numeric: tabular-nums;
+}
+
+.rb-metabox-badge-ok,
+.rb-metabox-badge-success {
+	background-color: var(--rb-color-success-subtle);
+	border-color: var(--rb-color-success-border);
+	color: var(--rb-color-success-text);
+}
+
+.rb-metabox-badge-muted {
+	background-color: var(--rb-color-bg-surface-alt);
+	border-color: var(--rb-color-border-subtle);
+	color: var(--rb-color-text-muted);
+}
+
+.rb-metabox-badge-warning {
+	background-color: var(--rb-color-warning-subtle);
+	border-color: var(--rb-color-warning-border);
+	color: var(--rb-color-warning-text);
+}
+
+.rb-metabox-badge-danger {
+	background-color: var(--rb-color-danger-subtle);
+	border-color: var(--rb-color-danger-border);
+	color: var(--rb-color-danger-text);
+}
+
+.rb-metabox-last-result {
+	margin: 0;
+	font-size: 12px;
+	color: var(--rb-color-text-muted);
+	font-variant-numeric: tabular-nums;
+}
+
+.rb-metabox-feedback {
+	padding: 8px 10px;
+	border-radius: var(--rb-radius-sm);
+	font-size: 12px;
+	line-height: 1.5;
+	border: 1px solid var(--rb-color-border-subtle);
+	background-color: var(--rb-color-bg-surface-alt);
+	color: var(--rb-color-text-primary);
+}
+
+.rb-metabox-feedback:empty {
+	display: none;
+}
+
+.rb-metabox-feedback-success {
+	background-color: var(--rb-color-success-subtle);
+	border-color: var(--rb-color-success-border);
+	color: var(--rb-color-success-text);
+}
+
+.rb-metabox-feedback-danger {
+	background-color: var(--rb-color-danger-subtle);
+	border-color: var(--rb-color-danger-border);
+	color: var(--rb-color-danger-text);
+}

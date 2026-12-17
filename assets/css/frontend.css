@@ -1,0 +1,594 @@
+/**
+ * ResidBan — Customer BACS Bank Card & Receipt Upload Styles
+ * Strict token-only color compliance (zero raw hex/rgb/oklch literals).
+ *
+ * @package SirAmirTey\ResidBan
+ */
+
+.rb-card-wrap {
+	direction: rtl;
+	text-align: right;
+	font-family: var(--rb-font-sans);
+	color: var(--rb-color-text-primary);
+	margin: 24px 0;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	box-sizing: border-box;
+}
+
+.rb-card-wrap *,
+.rb-card-wrap *::before,
+.rb-card-wrap *::after {
+	box-sizing: border-box;
+}
+
+.rb-card-wrap [hidden] {
+	display: none !important;
+}
+
+.rb-card-wrap .rb-num {
+	font-variant-numeric: tabular-nums;
+}
+
+/* Header */
+.rb-fe-header {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	padding-bottom: 12px;
+	border-bottom: 1px solid var(--rb-color-border-subtle);
+}
+
+.rb-fe-title {
+	margin: 0;
+	font-size: 18px;
+	font-weight: 700;
+	line-height: 1.4;
+	color: var(--rb-color-text-primary);
+}
+
+.rb-fe-subtitle {
+	margin: 4px 0 0;
+	font-size: 13.5px;
+	color: var(--rb-color-text-secondary);
+}
+
+.rb-total-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 14px;
+	border-radius: var(--rb-radius-pill);
+	background-color: var(--rb-color-accent-subtle);
+	border: 1px solid var(--rb-color-accent-border);
+	color: var(--rb-color-accent-text);
+	font-size: 13.5px;
+	font-weight: 700;
+}
+
+/* Notices */
+.rb-fe-notices {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.rb-fe-notice {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	padding: 12px 14px;
+	border-radius: var(--rb-radius-md);
+	border: 1px solid var(--rb-color-border-default);
+	background-color: var(--rb-color-bg-surface);
+	font-size: 13.5px;
+	line-height: 1.6;
+}
+
+.rb-fe-notice-icon {
+	flex-shrink: 0;
+	margin-top: 2px;
+}
+
+.rb-fe-notice-success {
+	background-color: var(--rb-color-success-subtle);
+	border-color: var(--rb-color-success-border);
+	color: var(--rb-color-success-text);
+}
+
+.rb-fe-notice-danger {
+	background-color: var(--rb-color-danger-subtle);
+	border-color: var(--rb-color-danger-border);
+	color: var(--rb-color-danger-text);
+}
+
+.rb-fe-notice-warning {
+	background-color: var(--rb-color-warning-subtle);
+	border-color: var(--rb-color-warning-border);
+	color: var(--rb-color-warning-text);
+}
+
+/* Bank Cards Grid */
+.rb-accounts-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(290px, 440px));
+	gap: 16px;
+}
+
+.rb-bank-card {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	padding: 20px;
+	border-radius: var(--rb-radius-lg);
+	background: linear-gradient(135deg in oklab, var(--rb-color-card-grad-start), var(--rb-color-card-grad-end));
+	color: var(--rb-color-card-text);
+	box-shadow: var(--rb-color-shadow-card);
+	overflow: hidden;
+}
+
+.rb-bank-card-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.rb-bank-name {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 15px;
+	font-weight: 700;
+	color: var(--rb-color-card-text);
+}
+
+.rb-bank-chip {
+	width: 34px;
+	height: 24px;
+	color: var(--rb-color-card-text-muted);
+	flex-shrink: 0;
+}
+
+.rb-card-number-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 10px;
+	padding: 10px 12px;
+	border-radius: var(--rb-radius-md);
+	background-color: var(--rb-color-card-overlay);
+}
+
+.rb-card-number {
+	font-family: var(--rb-font-mono);
+	font-size: clamp(14px, 3.8vw, 19px);
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	color: var(--rb-color-card-text);
+	direction: ltr;
+	unicode-bidi: isolate;
+	white-space: nowrap;
+}
+
+.rb-card-meta {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	padding-top: 8px;
+	border-top: 1px solid var(--rb-color-card-divider);
+}
+
+.rb-card-holder {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	font-size: 13px;
+}
+
+.rb-card-meta-label {
+	color: var(--rb-color-card-text-muted);
+	font-size: 12px;
+}
+
+.rb-card-meta-value {
+	color: var(--rb-color-card-text);
+	font-weight: 600;
+}
+
+.rb-iban-row {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+.rb-iban-value-wrap {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	flex-wrap: wrap;
+	max-width: 100%;
+}
+
+.rb-iban-code {
+	font-family: var(--rb-font-mono);
+	font-size: 12.5px;
+	color: var(--rb-color-card-text);
+	direction: ltr;
+	unicode-bidi: isolate;
+	letter-spacing: 0.03em;
+}
+
+#resid-ban-payment-card.rb-card-wrap button.rb-copy-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	padding: 5px 12px;
+	min-height: 30px;
+	border-radius: var(--rb-radius-pill);
+	border: 1px solid var(--rb-color-card-divider);
+	background-color: var(--rb-color-card-overlay);
+	background-image: none;
+	color: var(--rb-color-card-text);
+	box-shadow: none;
+	font-family: inherit;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.4;
+	text-transform: none;
+	text-decoration: none;
+	letter-spacing: 0;
+	cursor: pointer;
+	flex-shrink: 0;
+	transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+#resid-ban-payment-card.rb-card-wrap button.rb-copy-btn:hover,
+#resid-ban-payment-card.rb-card-wrap button.rb-copy-btn:active {
+	background-color: var(--rb-color-card-overlay-hover);
+	border-color: var(--rb-color-card-text-muted);
+	color: var(--rb-color-card-text);
+	background-image: none;
+}
+
+#resid-ban-payment-card.rb-card-wrap button.rb-copy-btn:focus-visible {
+	outline: none;
+	box-shadow: var(--rb-color-focus-ring);
+	background-color: var(--rb-color-card-overlay-hover);
+	color: var(--rb-color-card-text);
+}
+
+#resid-ban-payment-card.rb-card-wrap button.rb-copy-btn.is-copied,
+#resid-ban-payment-card.rb-card-wrap button.rb-copy-btn.is-copied:hover {
+	background-color: var(--rb-color-success-solid);
+	border-color: var(--rb-color-success-solid);
+	color: var(--rb-color-text-on-accent);
+}
+
+/* Receipt Upload / Submitted Section */
+.rb-receipt-card {
+	padding: 20px;
+	border-radius: var(--rb-radius-md);
+	border: 1px solid var(--rb-color-border-subtle);
+	background-color: var(--rb-color-bg-surface);
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.rb-receipt-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.rb-receipt-title {
+	margin: 0;
+	font-size: 16px;
+	font-weight: 700;
+	color: var(--rb-color-text-primary);
+}
+
+.rb-status-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 10px;
+	border-radius: var(--rb-radius-pill);
+	font-size: 12px;
+	font-weight: 600;
+	border: 1px solid var(--rb-color-border-default);
+	background-color: var(--rb-color-bg-surface-alt);
+	color: var(--rb-color-text-secondary);
+}
+
+.rb-status-badge-success {
+	background-color: var(--rb-color-success-subtle);
+	border-color: var(--rb-color-success-border);
+	color: var(--rb-color-success-text);
+}
+
+/* Submitted Preview */
+.rb-submitted-box {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	padding: 14px;
+	border-radius: var(--rb-radius-md);
+	border: 1px solid var(--rb-color-border-subtle);
+	background-color: var(--rb-color-bg-canvas);
+	flex-wrap: wrap;
+}
+
+.rb-submitted-thumb-wrap {
+	width: 88px;
+	height: 88px;
+	border-radius: var(--rb-radius-sm);
+	overflow: hidden;
+	border: 1px solid var(--rb-color-border-subtle);
+	background-color: var(--rb-color-bg-surface);
+	flex-shrink: 0;
+}
+
+.rb-submitted-thumb {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.rb-submitted-file-icon {
+	width: 64px;
+	height: 64px;
+	border-radius: var(--rb-radius-sm);
+	border: 1px solid var(--rb-color-accent-border);
+	background-color: var(--rb-color-accent-subtle);
+	color: var(--rb-color-accent-text);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.rb-submitted-details {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	flex: 1 1 220px;
+}
+
+.rb-submitted-filename {
+	font-size: 13.5px;
+	font-weight: 600;
+	color: var(--rb-color-text-primary);
+	word-break: break-all;
+}
+
+.rb-submitted-meta {
+	font-size: 12.5px;
+	color: var(--rb-color-text-secondary);
+}
+
+.rb-submitted-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--rb-color-accent-text);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+	align-self: flex-start;
+}
+
+/* Upload Form */
+.rb-upload-form {
+	display: flex;
+	flex-direction: column;
+	gap: 14px;
+}
+
+.rb-dropzone {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 24px 16px;
+	border-radius: var(--rb-radius-md);
+	border: 1.5px dashed var(--rb-color-border-control);
+	background-color: var(--rb-color-bg-canvas);
+	text-align: center;
+	cursor: pointer;
+	transition: border-color 150ms ease, background-color 150ms ease;
+}
+
+.rb-dropzone:hover,
+.rb-dropzone.is-dragover {
+	border-color: var(--rb-color-accent-solid);
+	background-color: var(--rb-color-accent-subtle);
+}
+
+.rb-dropzone:focus-within {
+	box-shadow: var(--rb-color-focus-ring);
+	border-color: var(--rb-color-accent-solid);
+}
+
+.rb-file-input {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	opacity: 0;
+	cursor: pointer;
+}
+
+.rb-dropzone-icon {
+	color: var(--rb-color-accent-text);
+}
+
+.rb-dropzone-title {
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--rb-color-text-primary);
+}
+
+.rb-dropzone-hint {
+	font-size: 12.5px;
+	color: var(--rb-color-text-muted);
+}
+
+.rb-selected-file {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 12px;
+	border-radius: var(--rb-radius-sm);
+	border: 1px solid var(--rb-color-accent-border);
+	background-color: var(--rb-color-bg-surface);
+	color: var(--rb-color-text-primary);
+	font-size: 12.5px;
+	font-weight: 600;
+}
+
+.rb-fe-field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.rb-fe-label {
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--rb-color-text-primary);
+}
+
+.rb-fe-input {
+	width: 100%;
+	max-width: 360px;
+	padding: 9px 12px;
+	border-radius: var(--rb-radius-sm);
+	border: 1px solid var(--rb-color-border-control);
+	background-color: var(--rb-color-bg-surface);
+	color: var(--rb-color-text-primary);
+	caret-color: var(--rb-color-accent-solid);
+	font-family: inherit;
+	font-size: 13.5px;
+	line-height: 1.5;
+	transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.rb-fe-input:focus {
+	outline: none;
+	border-color: var(--rb-color-accent-solid);
+	box-shadow: var(--rb-color-focus-ring);
+}
+
+.rb-fe-error {
+	padding: 8px 12px;
+	border-radius: var(--rb-radius-sm);
+	border: 1px solid var(--rb-color-danger-border);
+	background-color: var(--rb-color-danger-subtle);
+	color: var(--rb-color-danger-text);
+	font-size: 12.5px;
+	font-weight: 500;
+}
+
+.rb-fe-actions {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+#resid-ban-payment-card.rb-card-wrap button.rb-fe-submit-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 11px 22px;
+	min-height: 44px;
+	border-radius: var(--rb-radius-sm);
+	border: 1px solid var(--rb-color-accent-solid);
+	background-color: var(--rb-color-accent-solid);
+	background-image: none;
+	color: var(--rb-color-text-on-accent);
+	box-shadow: var(--rb-color-shadow-sm);
+	font-family: inherit;
+	font-size: 14px;
+	font-weight: 600;
+	line-height: 1.4;
+	text-transform: none;
+	text-decoration: none;
+	letter-spacing: 0;
+	cursor: pointer;
+	transition: background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+
+#resid-ban-payment-card.rb-card-wrap button.rb-fe-submit-btn:hover:not(:disabled),
+#resid-ban-payment-card.rb-card-wrap button.rb-fe-submit-btn:active:not(:disabled) {
+	background-color: var(--rb-color-accent-solid-hover);
+	border-color: var(--rb-color-accent-solid-hover);
+	color: var(--rb-color-text-on-accent);
+	background-image: none;
+	box-shadow: var(--rb-color-shadow-md);
+}
+
+#resid-ban-payment-card.rb-card-wrap button.rb-fe-submit-btn:focus-visible {
+	outline: none;
+	box-shadow: var(--rb-color-focus-ring);
+	background-color: var(--rb-color-accent-solid);
+	color: var(--rb-color-text-on-accent);
+}
+
+#resid-ban-payment-card.rb-card-wrap button.rb-fe-submit-btn:disabled {
+	opacity: 0.68;
+	cursor: not-allowed;
+}
+
+.rb-fe-spinner {
+	width: 15px;
+	height: 15px;
+	border: 2px solid var(--rb-color-card-divider);
+	border-top-color: var(--rb-color-text-on-accent);
+	border-radius: 50%;
+	display: inline-block;
+	animation: rbFeSpin 0.7s linear infinite;
+}
+
+@keyframes rbFeSpin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.rb-fe-locked {
+	margin: 0;
+	font-size: 13px;
+	color: var(--rb-color-text-muted);
+}
+
+@media (max-width: 640px) {
+	.rb-accounts-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.rb-fe-input {
+		max-width: 100%;
+	}
+
+	#resid-ban-payment-card.rb-card-wrap button.rb-fe-submit-btn {
+		width: 100%;
+	}
+}

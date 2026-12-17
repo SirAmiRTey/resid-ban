@@ -1,0 +1,19 @@
+name: پیشنهاد قابلیت جدید (Feature Request)
+description: پیشنهاد بهبود یا افزودن کانال/امکان جدید به رسیدبان
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: نیاز یا مشکل فعلی چیست؟
+      description: توضیح دهید این قابلیت چه مسئله‌ای را برای فروشگاه‌های ووکامرس حل می‌کند.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: راهکار پیشنهادی
+      description: رفتار، تنظیمات یا پیام‌رسان مورد نظر خود را شرح دهید.
+    validations:
+      required: true

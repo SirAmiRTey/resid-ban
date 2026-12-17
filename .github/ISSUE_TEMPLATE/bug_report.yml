@@ -1,0 +1,40 @@
+name: گزارش باگ (Bug Report)
+description: گزارش خطا یا مشکل عملکردی در افزونه رسیدبان
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ممنون از گزارش شما! لطفاً جزئیات زیر را با دقت تکمیل کنید تا مشکل سریع‌تر بررسی و برطرف شود.
+  - type: input
+    id: versions
+    attributes:
+      label: نسخه‌های سیستم
+      description: نسخه رسیدبان، وردپرس، ووکامرس و PHP
+      placeholder: "ResidBan 1.1.0 / WordPress 6.x / WooCommerce 9.x / PHP 8.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: hpos
+    attributes:
+      label: وضعیت ذخیره‌سازی سفارش‌ها (HPOS)
+      options:
+        - HPOS فعال است
+        - حالت کلاسیک (wp_posts)
+        - مطمئن نیستم
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: شرح مشکل و مراحل بازتولید
+      description: توضیح دهید چه کاری انجام دادید و چه خطایی رخ داد (در صورت وجود، متن خطای تب گزارش ارسال‌ها را بدون توکن ربات قرار دهید).
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: رفتار مورد انتظار
+    validations:
+      required: false

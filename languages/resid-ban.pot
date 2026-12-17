@@ -1,0 +1,1183 @@
+# Copyright (C) 2026 SirAmiRTey
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ResidBan 1.0.0\n"
+"Report-Msgid-Bugs-To: https://siramirtey.ir\n"
+"POT-Creation-Date: 2026-12-17 08:30+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: resid-ban\n"
+
+#: includes/channels/class-telegram-channel.php:83
+#: templates/admin-page.php:542
+msgid "تلگرام (Telegram)"
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:118
+msgid "توکن ربات تلگرام (Bot Token) وارد نشده است."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:236
+msgid "شناسه چت (Chat ID) خالی است."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:573
+msgid "ریدایرکت مسدود شد؛ سرور مقصد نباید پاسخ 3xx برگرداند."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:619
+msgid "زمان انتظار پاسخ از سرور واسط (Worker) به پایان رسید. اتصال Worker یا کندی موقت شبکه سرور را بررسی کنید."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:620
+msgid "زمان انتظار اتصال به تلگرام به پایان رسید (احتمال فیلترینگ یا مسدودیت شبکه در هاست ایران). لطفاً از سرور واسط Cloudflare Worker استفاده کنید."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:632
+msgid "خطای DNS: نام میزبان تلگرام یا سرور واسط پیدا نشد. آدرس Proxy URL و تنظیمات DNS هاست را بررسی کنید."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:640
+msgid "خطای گواهی یا اتصال امن SSL/TLS هنگام ارتباط با سرور مقصد. نسخه cURL/OpenSSL هاست یا گواهی دامنه واسط را بررسی کنید."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:647
+msgid "اتصال به سرور واسط برقرار نشد. فعال بودن دامنه Cloudflare Worker و پورت خروجی 443 هاست را بررسی کنید."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:648
+msgid "اتصال به api.telegram.org برقرار نشد (احتمال مسدودیت IP تلگرام در دیتاسنتر ایران). استفاده از Cloudflare Worker پیشنهاد می‌شود."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:660
+msgid "ریدایرکت مسدود شد؛ سرور واسط باید مستقیماً پاسخ تلگرام را برگرداند."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:669
+msgid "خطای ارتباط شبکه با سرور تلگرام: %s"
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:693
+msgid "خطای ۴۰۳ از سرور واسط (Cloudflare Worker): دسترسی رد شد. بررسی کنید اسکریپت Worker دقیقاً مسیر /bot* را مجاز کرده و فایروال کلودفلر درخواست سرور را مسدود نکرده باشد."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:701
+msgid "خطای ۴۰۴ از سرور واسط: مسیر Worker یافت نشد. مطمئن شوید کد روی Worker دیپلوی شده و در Proxy URL فقط آدرس پایه دامنه (بدون /bot) وارد شده است."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:711
+msgid "خطای داخلی سرور واسط (کد %d): اجرای اسکریپت Cloudflare Worker با خطا مواجه شد."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:724
+msgid "خطای ۴۰۰ تلگرام (Bad Request): شناسه چت نامعتبر است یا قالب HTML پیام ایراد دارد. (%s)"
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:734
+msgid "خطای ۴۰۱ تلگرام (Unauthorized): توکن ربات (Bot Token) نادرست یا باطل شده است."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:742
+msgid "خطای ۴۰۳ تلگرام (Forbidden): ربات مجوز ارسال پیام به این چت را ندارد (کاربر باید ربات را /start کند یا ربات در گروه/کانال ادمین باشد)."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:750
+msgid "خطای ۴۰۴ تلگرام: توکن ربات یا متد API نادرست است."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:764
+msgid "خطای ۴۲۹ تلگرام (Rate Limit): محدودیت موقت درخواست‌ها. تلاش مجدد پس از %d ثانیه توصیه می‌شود."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:767
+msgid "خطای ۴۲۹ تلگرام (Rate Limit): محدودیت موقت تعداد پیام. تلاش مجدد در صف انجام خواهد شد."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:777
+msgid "خطای موقت سرور تلگرام (کد %d). تلاش مجدد انجام خواهد شد."
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:789
+msgid "خطای غیرمنتظره (HTTP %1$d): %2$s"
+msgstr ""
+
+#: includes/channels/class-telegram-channel.php:791
+msgid "پاسخ نامعتبر از سرور."
+msgstr ""
+
+#: includes/class-admin-page.php:90
+#: templates/admin-page.php:164
+msgid "رسیدبان — مدیریت فیش بانکی و اطلاع‌رسانی سفارش"
+msgstr ""
+
+#: includes/class-admin-page.php:91
+msgid "رسیدبان"
+msgstr ""
+
+#: includes/class-admin-page.php:166
+#: templates/admin-page.php:557
+msgid "روبیکا (Rubika)"
+msgstr ""
+
+#: includes/class-admin-page.php:173
+#: templates/admin-page.php:570
+msgid "بله (Bale)"
+msgstr ""
+
+#: includes/class-admin-page.php:207
+msgid "شما مجوز مشاهده این صفحه را ندارید."
+msgstr ""
+
+#: includes/class-admin-page.php:227
+#: includes/class-message-formatter.php:477
+#: templates/admin-page.php:65
+msgid "در انتظار پرداخت"
+msgstr ""
+
+#: includes/class-admin-page.php:228
+#: includes/class-message-formatter.php:478
+#: templates/admin-page.php:66
+msgid "در حال انجام"
+msgstr ""
+
+#: includes/class-admin-page.php:229
+#: includes/class-message-formatter.php:138
+#: includes/class-message-formatter.php:479
+#: templates/admin-page.php:67
+msgid "در انتظار بررسی"
+msgstr ""
+
+#: includes/class-admin-page.php:230
+#: includes/class-message-formatter.php:480
+#: templates/admin-page.php:68
+msgid "تکمیل شده"
+msgstr ""
+
+#: includes/class-admin-page.php:231
+#: includes/class-message-formatter.php:481
+#: templates/admin-page.php:69
+msgid "لغو شده"
+msgstr ""
+
+#: includes/class-admin-page.php:232
+#: includes/class-message-formatter.php:482
+#: templates/admin-page.php:70
+msgid "مسترد شده"
+msgstr ""
+
+#: includes/class-admin-page.php:233
+#: includes/class-message-formatter.php:483
+#: templates/admin-page.php:71
+#: templates/admin-page.php:946
+msgid "ناموفق"
+msgstr ""
+
+#: includes/class-dispatcher.php:268
+msgid "ارسال خودکار اطلاع‌رسانی در تنظیمات غیرفعال است."
+msgstr ""
+
+#: includes/class-dispatcher.php:277
+msgid "پیکربندی کانال پیام‌رسان (توکن یا شناسه چت) کامل نیست."
+msgstr ""
+
+#: includes/class-dispatcher.php:287
+#: includes/class-order-admin.php:165
+msgid "سفارش یافت نشد."
+msgstr ""
+
+#: includes/class-dispatcher.php:319
+msgid "هیچ شناسه مقصدی تعریف نشده است."
+msgstr ""
+
+#: includes/class-dispatcher.php:460
+msgid "ثبت فیش بانکی"
+msgstr ""
+
+#: includes/class-message-formatter.php:61
+#: templates/admin-page.php:75
+msgid "شماره سفارش"
+msgstr ""
+
+#: includes/class-message-formatter.php:62
+msgid "شناسه یا شماره نمایشی سفارش ووکامرس"
+msgstr ""
+
+#: includes/class-message-formatter.php:66
+#: templates/admin-page.php:76
+msgid "وضعیت سفارش"
+msgstr ""
+
+#: includes/class-message-formatter.php:67
+msgid "برچسب فارسی وضعیت فعلی سفارش"
+msgstr ""
+
+#: includes/class-message-formatter.php:71
+#: templates/admin-page.php:77
+msgid "نام مشتری"
+msgstr ""
+
+#: includes/class-message-formatter.php:72
+msgid "نام و نام خانوادگی صورتحساب مشتری"
+msgstr ""
+
+#: includes/class-message-formatter.php:76
+#: templates/admin-page.php:78
+msgid "تلفن تماس"
+msgstr ""
+
+#: includes/class-message-formatter.php:77
+msgid "شماره تماس ثبت‌شده در سفارش"
+msgstr ""
+
+#: includes/class-message-formatter.php:81
+#: templates/admin-page.php:79
+msgid "شهر"
+msgstr ""
+
+#: includes/class-message-formatter.php:82
+msgid "شهر مقصد ارسال یا صورتحساب"
+msgstr ""
+
+#: includes/class-message-formatter.php:86
+#: templates/admin-page.php:80
+msgid "مبلغ کل"
+msgstr ""
+
+#: includes/class-message-formatter.php:87
+msgid "مبلغ کل سفارش بدون تگ‌های HTML ووکامرس"
+msgstr ""
+
+#: includes/class-message-formatter.php:91
+#: templates/admin-page.php:81
+msgid "روش پرداخت"
+msgstr ""
+
+#: includes/class-message-formatter.php:92
+msgid "عنوان روش پرداخت انتخاب‌شده توسط مشتری"
+msgstr ""
+
+#: includes/class-message-formatter.php:96
+msgid "فهرست اقلام"
+msgstr ""
+
+#: includes/class-message-formatter.php:97
+msgid "نام و تعداد کالاهای سفارش"
+msgstr ""
+
+#: includes/class-message-formatter.php:101
+#: templates/admin-page.php:83
+msgid "یادداشت مشتری"
+msgstr ""
+
+#: includes/class-message-formatter.php:102
+msgid "توضیحات مشتری هنگام ثبت سفارش"
+msgstr ""
+
+#: includes/class-message-formatter.php:106
+#: templates/admin-page.php:84
+msgid "کد پیگیری فیش"
+msgstr ""
+
+#: includes/class-message-formatter.php:107
+msgid "شماره پیگیری یا ارجاع بانکی واردشده توسط مشتری"
+msgstr ""
+
+#: includes/class-message-formatter.php:111
+#: templates/admin-page.php:85
+msgid "لینک فیش"
+msgstr ""
+
+#: includes/class-message-formatter.php:112
+msgid "لینک مستقیم فایل فیش بانکی آپلودشده"
+msgstr ""
+
+#: includes/class-message-formatter.php:116
+#: templates/admin-page.php:86
+msgid "لینک سفارش"
+msgstr ""
+
+#: includes/class-message-formatter.php:117
+msgid "لینک صفحه مدیریت سفارش در پیشخوان وردپرس"
+msgstr ""
+
+#: includes/class-message-formatter.php:139
+msgid "سارا محمدی"
+msgstr ""
+
+#: includes/class-message-formatter.php:141
+msgid "تهران"
+msgstr ""
+
+#: includes/class-message-formatter.php:143
+msgid "انتقال مستقیم بانکی (کارت به کارت)"
+msgstr ""
+
+#: includes/class-message-formatter.php:145
+msgid "لطفاً پیش از ارسال با هماهنگی تماس بگیرید."
+msgstr ""
+
+#: includes/class-message-formatter.php:234
+msgid "مشتری مهمان"
+msgstr ""
+
+#: includes/class-message-formatter.php:286
+msgid "ندارد"
+msgstr ""
+
+#: includes/class-message-formatter.php:484
+msgid "پیش‌نویس تسویه‌حساب"
+msgstr ""
+
+#: includes/class-order-admin.php:87
+msgid "رسیدبان — فیش بانکی و تلگرام"
+msgstr ""
+
+#: includes/class-order-admin.php:148
+msgid "در حال ارسال مجدد..."
+msgstr ""
+
+#: includes/class-order-admin.php:149
+msgid "اطلاع‌رسانی با موفقیت ارسال شد."
+msgstr ""
+
+#: includes/class-order-admin.php:150
+msgid "خطا در ارسال مجدد اطلاع‌رسانی."
+msgstr ""
+
+#: includes/class-order-admin.php:203
+msgid "فیش بانکی مشتری"
+msgstr ""
+
+#: includes/class-order-admin.php:209
+msgid "تصویر فیش بانکی"
+msgstr ""
+
+#: includes/class-order-admin.php:213
+msgid "مشاهده فایل فیش (PDF)"
+msgstr ""
+
+#: includes/class-order-admin.php:219
+msgid "کد پیگیری:"
+msgstr ""
+
+#: includes/class-order-admin.php:226
+msgid "زمان ثبت:"
+msgstr ""
+
+#: includes/class-order-admin.php:235
+msgid "تایید فیش (در حال انجام)"
+msgstr ""
+
+#: includes/class-order-admin.php:238
+msgid "تکمیل سفارش"
+msgstr ""
+
+#: includes/class-order-admin.php:243
+msgid "هنوز فیشی برای این سفارش بارگذاری نشده است."
+msgstr ""
+
+#: includes/class-order-admin.php:250
+msgid "وضعیت اطلاع‌رسانی تلگرام"
+msgstr ""
+
+#: includes/class-order-admin.php:261
+msgid "هنوز ارسالی ثبت نشده"
+msgstr ""
+
+#: includes/class-order-admin.php:275
+msgid "آخرین ارسال: %1$d از %2$d مقصد (%3$s)"
+msgstr ""
+
+#: includes/class-order-admin.php:286
+msgid "ارسال مجدد اطلاع‌رسانی"
+msgstr ""
+
+#: includes/class-order-admin.php:301
+msgid "شما مجوز تایید سفارش را ندارید."
+msgstr ""
+
+#: includes/class-order-admin.php:319
+msgid "فیش بانکی توسط مدیریت از طریق رسیدبان تایید شد."
+msgstr ""
+
+#: includes/class-order-admin.php:352
+#: includes/class-order-admin.php:357
+msgid "فیش بانکی"
+msgstr ""
+
+#: includes/class-order-admin.php:408
+msgid "رسید ثبت شد ✓"
+msgstr ""
+
+#: includes/class-order-admin.php:464
+msgid "رسیدبان: %d سفارش در انتظار بررسی دارای فیش بانکی ثبت‌شده است."
+msgstr ""
+
+#: includes/class-order-admin.php:470
+msgid "مشاهده سفارش‌ها"
+msgstr ""
+
+#: includes/class-plugin.php:158
+msgid "تنظیمات"
+msgstr ""
+
+#: includes/class-receipt-handler.php:113
+#: templates/bank-card.php:50
+msgid "کپی شد!"
+msgstr ""
+
+#: includes/class-receipt-handler.php:114
+msgid "کپی انجام نشد"
+msgstr ""
+
+#: includes/class-receipt-handler.php:115
+msgid "حجم فایل بیشتر از سقف مجاز است."
+msgstr ""
+
+#: includes/class-receipt-handler.php:116
+msgid "فرمت فایل انتخاب‌شده مجاز نیست."
+msgstr ""
+
+#: includes/class-receipt-handler.php:117
+#: templates/bank-card.php:63
+msgid "در حال ارسال فیش..."
+msgstr ""
+
+#: includes/class-receipt-handler.php:250
+msgid "فیش بانکی شما با موفقیت ثبت شد و برای بررسی به مدیریت ارسال گردید."
+msgstr ""
+
+#: includes/class-receipt-handler.php:279
+msgid "درخواست نامعتبر است."
+msgstr ""
+
+#: includes/class-receipt-handler.php:290
+msgid "شماره سفارش معتبر نیست."
+msgstr ""
+
+#: includes/class-receipt-handler.php:297
+msgid "نشست امنیتی منقضی شده است. لطفاً صفحه را تازه‌سازی کنید و دوباره تلاش کنید."
+msgstr ""
+
+#: includes/class-receipt-handler.php:305
+#: includes/class-rest-controller.php:402
+msgid "سفارش مورد نظر یافت نشد."
+msgstr ""
+
+#: includes/class-receipt-handler.php:312
+msgid "شما مجوز ثبت فیش برای این سفارش را ندارید."
+msgstr ""
+
+#: includes/class-receipt-handler.php:320
+msgid "وضعیت فعلی این سفارش امکان ثبت یا تغییر فیش بانکی را ندارد."
+msgstr ""
+
+#: includes/class-receipt-handler.php:327
+msgid "لطفاً فایل تصویر یا PDF فیش بانکی را انتخاب کنید."
+msgstr ""
+
+#: includes/class-receipt-handler.php:335
+msgid "خطا در دریافت فایل آپلودشده. لطفاً دوباره تلاش کنید."
+msgstr ""
+
+#: includes/class-receipt-handler.php:346
+msgid "فایل موقت آپلود در دسترس نیست."
+msgstr ""
+
+#: includes/class-receipt-handler.php:357
+msgid "حجم فایل باید کمتر از %d مگابایت باشد."
+msgstr ""
+
+#: includes/class-receipt-handler.php:375
+msgid "فرمت فایل مجاز نیست. لطفاً تصویر (JPG/PNG/WebP) یا فایل PDF معتبر ارسال کنید."
+msgstr ""
+
+#: includes/class-receipt-handler.php:382
+msgid "محتوای واقعی فایل با فرمت انتخاب‌شده مطابقت ندارد و معتبر نیست."
+msgstr ""
+
+#: includes/class-receipt-handler.php:404
+msgid "فیش بانکی توسط مشتری بارگذاری شد (پیوست #%1$d، کد پیگیری: %2$s)."
+msgstr ""
+
+#: includes/class-receipt-handler.php:410
+msgid "فیش بانکی توسط مشتری بارگذاری شد (پیوست #%d)."
+msgstr ""
+
+#: includes/class-receipt-handler.php:653
+msgid "ماژول بارگذاری رسانه وردپرس در دسترس نیست."
+msgstr ""
+
+#: includes/class-rest-controller.php:176
+msgid "شما دسترسی لازم برای مدیریت افزونه رسیدبان را ندارید."
+msgstr ""
+
+#: includes/class-rest-controller.php:215
+msgid "تنظیمات با موفقیت ذخیره شد."
+msgstr ""
+
+#: includes/class-rest-controller.php:301
+msgid "حداقل یک شناسه چت (Chat ID) معتبر وارد کنید."
+msgstr ""
+
+#: includes/class-rest-controller.php:385
+msgid "تاریخچه گزارش‌ها پاک شد."
+msgstr ""
+
+#: includes/class-rest-controller.php:425
+msgid "پیام اطلاع‌رسانی با موفقیت دوباره ارسال شد."
+msgstr ""
+
+#: includes/class-rest-controller.php:426
+msgid "ارسال مجدد ناموفق بود."
+msgstr ""
+
+#: includes/class-settings.php:659
+msgid "آدرس سرور واسط (Proxy URL) معتبر نیست."
+msgstr ""
+
+#: includes/class-settings.php:667
+msgid "آدرس سرور واسط باید حتماً با پروتکل امن https:// شروع شود."
+msgstr ""
+
+#: includes/class-settings.php:675
+msgid "آدرس سرور واسط نباید شامل نام کاربری، پارامتر کوئری (?) یا هشتگ (#) باشد."
+msgstr ""
+
+#: includes/class-settings.php:683
+msgid "آدرس سرور واسط توسط بررسی امنیتی وردپرس رد شد."
+msgstr ""
+
+#: includes/class-settings.php:692
+msgid "نام میزبان در آدرس سرور واسط نامعتبر است."
+msgstr ""
+
+#: includes/class-settings.php:701
+msgid "استفاده از میزبان محلی یا شبکه داخلی در آدرس پروکسی مجاز نیست."
+msgstr ""
+
+#: includes/class-settings.php:711
+msgid "استفاده از دامنه‌های محلی (.local / .internal) در آدرس پروکسی مجاز نیست."
+msgstr ""
+
+#: includes/class-settings.php:721
+msgid "آدرس IP خصوصی، لوپ‌بک یا متادیتا در Proxy URL مجاز نیست."
+msgstr ""
+
+#: includes/class-settings.php:732
+msgid "دامنه پروکسی به یک IP داخلی یا غیرمجاز اشاره می‌کند."
+msgstr ""
+
+#: resid-ban.php:85
+msgid "افزونه رسیدبان (ResidBan) برای عملکرد صحیح نیازمند فعال بودن افزونه ووکامرس (WooCommerce) است."
+msgstr ""
+
+#: templates/admin-page.php:82
+msgid "اقلام سفارش"
+msgstr ""
+
+#: templates/admin-page.php:130
+msgid "JPG / JPEG"
+msgstr ""
+
+#: templates/admin-page.php:131
+msgid "PNG"
+msgstr ""
+
+#: templates/admin-page.php:132
+msgid "WebP"
+msgstr ""
+
+#: templates/admin-page.php:133
+msgid "PDF"
+msgstr ""
+
+#: templates/admin-page.php:149
+msgid "برای مدیریت تنظیمات رسیدبان و اجرای تست‌های اتصال، فعال بودن جاوااسکریپت در مرورگر الزامی است."
+msgstr ""
+
+#: templates/admin-page.php:165
+msgid "نمایش کارت‌به‌کارت مدرن برای مشتریان، دریافت امن فیش پرداخت و ارسال خودکار به پیام‌رسان با پشتیبانی از Worker"
+msgstr ""
+
+#: templates/admin-page.php:169
+msgid "وضعیت محیط اجرا و اتصال"
+msgstr ""
+
+#: templates/admin-page.php:175
+msgid "تلگرام: سرور واسط (Worker)"
+msgstr ""
+
+#: templates/admin-page.php:176
+msgid "تلگرام: اتصال مستقیم"
+msgstr ""
+
+#: templates/admin-page.php:187
+msgid "Action Scheduler فعال"
+msgstr ""
+
+#: templates/admin-page.php:194
+msgid "Action Scheduler و WP-Cron غیرفعال"
+msgstr ""
+
+#: templates/admin-page.php:195
+msgid "Action Scheduler غیرفعال (WP-Cron)"
+msgstr ""
+
+#: templates/admin-page.php:206
+msgid "%1$s · WC %2$s · PHP %3$s"
+msgstr ""
+
+#: templates/admin-page.php:207
+msgid "HPOS فعال"
+msgstr ""
+
+#: templates/admin-page.php:207
+msgid "حالت کلاسیک"
+msgstr ""
+
+#: templates/admin-page.php:218
+msgid "بخش‌های تنظیمات رسیدبان"
+msgstr ""
+
+#: templates/admin-page.php:233
+msgid "کارت‌به‌کارت و آپلود فیش"
+msgstr ""
+
+#: templates/admin-page.php:250
+msgid "پیام‌رسان‌ها"
+msgstr ""
+
+#: templates/admin-page.php:269
+msgid "قالب پیام و رویدادها"
+msgstr ""
+
+#: templates/admin-page.php:290
+msgid "گزارش ارسال‌ها"
+msgstr ""
+
+#: templates/admin-page.php:310
+msgid "کارت بانکی مدرن و بارگذاری فیش واریزی"
+msgstr ""
+
+#: templates/admin-page.php:311
+msgid "تنظیم منبع شماره کارت‌های فروشگاه و محدودیت‌های فایل فیش ارسالی مشتری"
+msgstr ""
+
+#: templates/admin-page.php:318
+msgid "نمایش کارت مدرن و فرم ارسال فیش در صفحه تشکر و سفارش"
+msgstr ""
+
+#: templates/admin-page.php:319
+msgid "برای سفارش‌های پرداخت با انتقال بانکی مستقیم (BACS)، کارت با دکمه کپی یک‌کلیکی و فرم آپلود فیش نمایش داده می‌شود."
+msgstr ""
+
+#: templates/admin-page.php:325
+#: templates/admin-page.php:477
+#: templates/admin-page.php:491
+#: templates/admin-page.php:528
+#: templates/admin-page.php:783
+#: templates/admin-page.php:797
+msgid "فعال"
+msgstr ""
+
+#: templates/admin-page.php:325
+#: templates/admin-page.php:477
+#: templates/admin-page.php:491
+#: templates/admin-page.php:528
+#: templates/admin-page.php:783
+#: templates/admin-page.php:797
+msgid "غیرفعال"
+msgstr ""
+
+#: templates/admin-page.php:331
+msgid "منبع اطلاعات حساب بانکی"
+msgstr ""
+
+#: templates/admin-page.php:336
+msgid "خواندن خودکار از ووکامرس (BACS)"
+msgstr ""
+
+#: templates/admin-page.php:337
+msgid "همگام با حساب‌های ثبت‌شده در پیکربندی پرداخت انتقال بانکی ووکامرس"
+msgstr ""
+
+#: templates/admin-page.php:344
+msgid "تعریف دستی کارت و شبا (جایگزین)"
+msgstr ""
+
+#: templates/admin-page.php:345
+msgid "نمایش مشخصات کارت اختصاصی زیر به جای حساب‌های پیش‌فرض ووکامرس"
+msgstr ""
+
+#: templates/admin-page.php:354
+msgid "حساب‌های خوانده‌شده از ووکامرس"
+msgstr ""
+
+#: templates/admin-page.php:356
+msgid "مدیریت حساب‌های BACS در ووکامرس"
+msgstr ""
+
+#: templates/admin-page.php:372
+msgid "حساب بانکی"
+msgstr ""
+
+#: templates/admin-page.php:387
+msgid "هنوز هیچ حساب بانکی در بخش پرداخت انتقال بانکی (BACS) ووکامرس ثبت نشده است. از لینک بالا یک حساب اضافه کنید یا گزینه تعریف دستی را انتخاب کنید."
+msgstr ""
+
+#: templates/admin-page.php:396
+msgid "نام بانک"
+msgstr ""
+
+#: templates/admin-page.php:397
+msgid "مثال: بانک ملت"
+msgstr ""
+
+#: templates/admin-page.php:400
+msgid "نام صاحب حساب"
+msgstr ""
+
+#: templates/admin-page.php:401
+msgid "نام کامل دارنده کارت"
+msgstr ""
+
+#: templates/admin-page.php:407
+msgid "شماره کارت ۱۶ رقمی"
+msgstr ""
+
+#: templates/admin-page.php:411
+msgid "شماره شبا (اختیاری)"
+msgstr ""
+
+#: templates/admin-page.php:419
+msgid "فرمت‌های مجاز فیش"
+msgstr ""
+
+#: templates/admin-page.php:436
+msgid "حداکثر حجم مجاز فایل (مگابایت)"
+msgstr ""
+
+#: templates/admin-page.php:446
+msgid "بازه مجاز: ۱ تا ۲۰ مگابایت. تلگرام تصویر تا ۱۰ مگابایت را به صورت عکس و PDF تا ۲۰ مگابایت را به صورت فایل ارسال می‌کند."
+msgstr ""
+
+#: templates/admin-page.php:451
+msgid "وضعیت‌های مجاز برای بارگذاری فیش توسط مشتری"
+msgstr ""
+
+#: templates/admin-page.php:465
+msgid "برای امنیت مالی، در وضعیت‌های نهایی (مانند تکمیل‌شده یا در حال انجام) فرم آپلود قفل می‌شود."
+msgstr ""
+
+#: templates/admin-page.php:470
+msgid "نمایش نشان «فیش ثبت شد» در جدول سفارش‌های پیشخوان"
+msgstr ""
+
+#: templates/admin-page.php:471
+msgid "سازگار با HPOS و جداول کلاسیک ووکامرس برای تشخیص سریع سفارش‌های دارای فیش."
+msgstr ""
+
+#: templates/admin-page.php:484
+msgid "هشدار پیشخوان برای فیش‌های در انتظار تایید"
+msgstr ""
+
+#: templates/admin-page.php:485
+msgid "نمایش تعداد سفارش‌های در انتظار بررسی که فیش واریزی آن‌ها ثبت شده است."
+msgstr ""
+
+#: templates/admin-page.php:513
+msgid "کانال‌های اطلاع‌رسانی و اتصال تلگرام"
+msgstr ""
+
+#: templates/admin-page.php:514
+msgid "پیکربندی ربات، شناسه‌های گیرنده، نحوه ارسال و سرور واسط بدون نیاز به دانش فنی"
+msgstr ""
+
+#: templates/admin-page.php:521
+msgid "فعال‌سازی ارسال خودکار اعلان‌ها"
+msgstr ""
+
+#: templates/admin-page.php:522
+msgid "در صورت غیرفعال بودن، ارسال خودکار سفارش و فیش متوقف می‌شود اما ابزارهای تست همچنان قابل اجرا هستند."
+msgstr ""
+
+#: templates/admin-page.php:534
+msgid "پیام‌رسان‌های پشتیبانی‌شده"
+msgstr ""
+
+#: templates/admin-page.php:545
+msgid "پیکربندی‌شده"
+msgstr ""
+
+#: templates/admin-page.php:545
+msgid "نیازمند توکن و چت‌آیدی"
+msgstr ""
+
+#: templates/admin-page.php:548
+msgid "ارسال پیام HTML، تصویر فیش و فایل PDF به ربات، گروه یا کانال تلگرام با پشتیبانی از پروکسی Cloudflare."
+msgstr ""
+
+#: templates/admin-page.php:559
+#: templates/admin-page.php:572
+msgid "به‌زودی"
+msgstr ""
+
+#: templates/admin-page.php:561
+msgid "ساختار ماژولار کانال آماده افزودن اتصال رسمی ربات روبیکا در نسخه‌های بعدی است."
+msgstr ""
+
+#: templates/admin-page.php:574
+msgid "اتصال مستقیم بازوی پیام‌رسان بله از طریق رابط یکپارچه Channel_Interface."
+msgstr ""
+
+#: templates/admin-page.php:583
+msgid "توکن ربات تلگرام (Bot Token)"
+msgstr ""
+
+#: templates/admin-page.php:586
+msgid "توکن ذخیره شده است"
+msgstr ""
+
+#: templates/admin-page.php:607
+msgid "نمایش یا مخفی کردن توکن ربات"
+msgstr ""
+
+#: templates/admin-page.php:614
+msgid "نمایش"
+msgstr ""
+
+#: templates/admin-page.php:618
+msgid "حذف توکن"
+msgstr ""
+
+#: templates/admin-page.php:622
+msgid "برای حفظ امنیت، توکن ذخیره‌شده به صورت ماسک‌شده نمایش داده می‌شود و در صورت تغییر ندادن، همان توکن قبلی حفظ خواهد شد."
+msgstr ""
+
+#: templates/admin-page.php:626
+msgid "شناسه‌های چت گیرنده (Chat IDs)"
+msgstr ""
+
+#: templates/admin-page.php:635
+msgid "یک یا چند شناسه عددی، شناسه گروه/کانال (-100...) یا نام کاربری (@username) را با ویرگول یا خط جدید جدا کنید."
+msgstr ""
+
+#: templates/admin-page.php:640
+msgid "حالت صف و زمان‌بندی ارسال"
+msgstr ""
+
+#: templates/admin-page.php:645
+msgid "صف پس‌زمینه Action Scheduler (پیشنهادی)"
+msgstr ""
+
+#: templates/admin-page.php:646
+msgid "بدون کند کردن صفحه پرداخت یا پیشخوان؛ ارسال در پس‌زمینه با قابلیت تلاش مجدد."
+msgstr ""
+
+#: templates/admin-page.php:653
+msgid "ارسال فوری (۶ ثانیه) + تلاش مجدد در صف"
+msgstr ""
+
+#: templates/admin-page.php:654
+msgid "مناسب سایت‌هایی که WP-Cron غیرفعال است؛ در صورت خطای شبکه به صورت خودکار به صف منتقل می‌شود."
+msgstr ""
+
+#: templates/admin-page.php:662
+msgid "آدرس سرور واسط Cloudflare Worker (اختیاری)"
+msgstr ""
+
+#: templates/admin-page.php:673
+msgid "اگر سرور هاست در ایران قرار دارد و دسترسی مستقیم به api.telegram.org مسدود است، نشانی HTTPS ورکر کلودفلر خود را بدون / انتهایی وارد کنید."
+msgstr ""
+
+#: templates/admin-page.php:678
+msgid "راهنمای ساخت سریع سرور واسط امن (کد ۱۰ خطی Cloudflare Worker)"
+msgstr ""
+
+#: templates/admin-page.php:684
+msgid "این کد فقط مسیرهای معتبر /bot<token>/<method> را عبور می‌دهد و ارسال فایل فیش (multipart) را بدون تغییر منتقل می‌کند."
+msgstr ""
+
+#: templates/admin-page.php:686
+msgid "فایل worker.js در Cloudflare Workers:"
+msgstr ""
+
+#: templates/admin-page.php:688
+msgid "کپی کد Worker"
+msgstr ""
+
+#: templates/admin-page.php:696
+msgid "ابزارهای تست و عیب‌یابی فوری"
+msgstr ""
+
+#: templates/admin-page.php:705
+msgid "تست اتصال (getMe)"
+msgstr ""
+
+#: templates/admin-page.php:714
+msgid "دریافت خودکار Chat ID"
+msgstr ""
+
+#: templates/admin-page.php:722
+msgid "ارسال پیام تستی"
+msgstr ""
+
+#: templates/admin-page.php:748
+msgid "رویدادهای ارسال و قالب پیام"
+msgstr ""
+
+#: templates/admin-page.php:749
+msgid "انتخاب وضعیت‌های سفارش، اعلان آپلود فیش و شخصی‌سازی متن HTML تلگرام"
+msgstr ""
+
+#: templates/admin-page.php:752
+msgid "بازگردانی قالب پیش‌فرض"
+msgstr ""
+
+#: templates/admin-page.php:758
+msgid "وضعیت‌های سفارش محرک ارسال پیام"
+msgstr ""
+
+#: templates/admin-page.php:776
+msgid "ارسال اعلان هنگام ثبت فیش بانکی توسط مشتری"
+msgstr ""
+
+#: templates/admin-page.php:777
+msgid "حتی اگر قبلاً اعلان تغییر وضعیت سفارش ارسال شده باشد، با آپلود فیش پیام مجزا ارسال می‌شود."
+msgstr ""
+
+#: templates/admin-page.php:790
+msgid "ارسال خودکار عکس یا فایل PDF فیش همراه پیام"
+msgstr ""
+
+#: templates/admin-page.php:791
+msgid "از طریق متد sendPhoto یا sendDocument تلگرام ارسال می‌شود و در صورت حجم بالا به پیام متنی با لینک فیش بازمی‌گردد."
+msgstr ""
+
+#: templates/admin-page.php:803
+msgid "متغیرهای قابل درج در متن (با کلیک در محل نشانگر درج می‌شوند)"
+msgstr ""
+
+#: templates/admin-page.php:819
+msgid "متن قالب پیام (HTML تلگرام)"
+msgstr ""
+
+#: templates/admin-page.php:826
+msgid "تگ‌های مجاز تلگرام: <b>، <i>، <u>، <s>، <code>، <pre> و <a href=\"...\">."
+msgstr ""
+
+#: templates/admin-page.php:833
+msgid "پیش‌نمایش زنده پیام تلگرام"
+msgstr ""
+
+#: templates/admin-page.php:835
+msgid "پیش‌نمایش زنده در تلگرام"
+msgstr ""
+
+#: templates/admin-page.php:836
+msgid "داده نمونه"
+msgstr ""
+
+#: templates/admin-page.php:847
+msgid "پیوست فیش واریزی (sendPhoto / sendDocument)"
+msgstr ""
+
+#: templates/admin-page.php:872
+msgid "گزارش ارسال‌های اخیر"
+msgstr ""
+
+#: templates/admin-page.php:873
+msgid "نگهداری ۲۰ رویداد آخر ارسال وضعیت سفارش و فیش واریزی همراه با وضعیت و تاخیر سرور"
+msgstr ""
+
+#: templates/admin-page.php:878
+msgid "پاک‌سازی گزارش‌ها"
+msgstr ""
+
+#: templates/admin-page.php:882
+msgid "تمام ۲۰ ردیف گزارش حذف شود؟"
+msgstr ""
+
+#: templates/admin-page.php:884
+msgid "تایید حذف"
+msgstr ""
+
+#: templates/admin-page.php:887
+msgid "انصراف"
+msgstr ""
+
+#: templates/admin-page.php:901
+msgid "هنوز اعلانی ثبت نشده است"
+msgstr ""
+
+#: templates/admin-page.php:902
+msgid "پس از اولین تست ارسال یا تغییر وضعیت سفارش و ثبت فیش، جزئیات پاسخ سرور در اینجا نمایش داده می‌شود."
+msgstr ""
+
+#: templates/admin-page.php:908
+#: templates/admin-page.php:937
+msgid "زمان"
+msgstr ""
+
+#: templates/admin-page.php:909
+#: templates/admin-page.php:938
+msgid "سفارش"
+msgstr ""
+
+#: templates/admin-page.php:910
+#: templates/admin-page.php:941
+msgid "رویداد"
+msgstr ""
+
+#: templates/admin-page.php:911
+#: templates/admin-page.php:942
+msgid "کانال / نوع"
+msgstr ""
+
+#: templates/admin-page.php:912
+#: templates/admin-page.php:943
+msgid "گیرنده"
+msgstr ""
+
+#: templates/admin-page.php:913
+#: templates/admin-page.php:944
+msgid "وضعیت"
+msgstr ""
+
+#: templates/admin-page.php:914
+#: templates/admin-page.php:949
+msgid "تاخیر / جزئیات"
+msgstr ""
+
+#: templates/admin-page.php:939
+msgid "تست"
+msgstr ""
+
+#: templates/admin-page.php:946
+msgid "موفق"
+msgstr ""
+
+#: templates/admin-page.php:953
+msgid "%d میلی‌ثانیه"
+msgstr ""
+
+#: templates/admin-page.php:969
+msgid "تغییرات ذخیره نشده دارید"
+msgstr ""
+
+#: templates/admin-page.php:981
+msgid "ذخیره تنظیمات"
+msgstr ""
+
+#: templates/bank-card.php:51
+#: templates/bank-card.php:179
+#: templates/bank-card.php:207
+msgid "کپی"
+msgstr ""
+
+#: templates/bank-card.php:54
+msgid "فرمت فایل مجاز نیست. فرمت‌های مجاز: %s"
+msgstr ""
+
+#: templates/bank-card.php:59
+msgid "حجم فایل نباید بیشتر از %d مگابایت باشد."
+msgstr ""
+
+#: templates/bank-card.php:62
+msgid "ابتدا تصویر یا فایل PDF فیش پرداخت را انتخاب کنید."
+msgstr ""
+
+#: templates/bank-card.php:72
+msgid "اطلاعات کارت‌به‌کارت و ارسال فیش پرداخت"
+msgstr ""
+
+#: templates/bank-card.php:77
+msgid "پرداخت کارت‌به‌کارت و ثبت فیش واریزی"
+msgstr ""
+
+#: templates/bank-card.php:83
+msgid "سفارش #%1$d%2$s"
+msgstr ""
+
+#: templates/bank-card.php:94
+msgid "مبلغ قابل پرداخت:"
+msgstr ""
+
+#: templates/bank-card.php:153
+msgid "کارت بانکی مقصد"
+msgstr ""
+
+#: templates/bank-card.php:173
+msgid "کپی شماره کارت"
+msgstr ""
+
+#: templates/bank-card.php:187
+msgid "به نام:"
+msgstr ""
+
+#: templates/bank-card.php:194
+msgid "شماره شبا:"
+msgstr ""
+
+#: templates/bank-card.php:201
+msgid "کپی شماره شبا"
+msgstr ""
+
+#: templates/bank-card.php:220
+msgid "ثبت تصویر یا فایل فیش واریزی"
+msgstr ""
+
+#: templates/bank-card.php:226
+msgid "فیش ثبت شده است"
+msgstr ""
+
+#: templates/bank-card.php:230
+msgid "در انتظار ارسال فیش"
+msgstr ""
+
+#: templates/bank-card.php:241
+msgid "فیش واریزی"
+msgstr ""
+
+#: templates/bank-card.php:248
+msgid "تصویر فیش واریزی"
+msgstr ""
+
+#: templates/bank-card.php:269
+msgid "کد پیگیری بانکی: %s"
+msgstr ""
+
+#: templates/bank-card.php:282
+msgid "زمان ثبت: %s"
+msgstr ""
+
+#: templates/bank-card.php:291
+msgid "مشاهده فایل فیش"
+msgstr ""
+
+#: templates/bank-card.php:326
+msgid "انتخاب فایل جدید برای جایگزینی فیش"
+msgstr ""
+
+#: templates/bank-card.php:327
+msgid "فایل فیش پرداخت را اینجا بکشید یا کلیک کنید"
+msgstr ""
+
+#: templates/bank-card.php:335
+msgid "فرمت‌های مجاز: %1$s · حداکثر حجم: %2$d مگابایت"
+msgstr ""
+
+#: templates/bank-card.php:349
+msgid "کد پیگیری / شماره ارجاع بانکی (اختیاری)"
+msgstr ""
+
+#: templates/bank-card.php:368
+msgid "ثبت و ارسال فیش پرداخت"
+msgstr ""
+
+#: templates/bank-card.php:374
+msgid "امکان بارگذاری فیش در وضعیت فعلی این سفارش فعال نیست."
+msgstr ""

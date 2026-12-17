@@ -1,0 +1,176 @@
+/**
+ * ResidBan Design System Tokens (OKLCH sRGB-safe Primitives + Semantic Roles)
+ * Tier 1: Primitives (--rb-{hue}-{step})
+ * Tier 2: Semantic role tokens (--rb-color-*)
+ *
+ * @package SirAmirTey\ResidBan
+ */
+
+:root {
+	/* ======================================================================
+	   Tier 1: Color Primitives (sRGB-safe OKLCH Ramps, 50-950)
+	   ====================================================================== */
+	--rb-white: oklch(1 0 0);
+
+	/* Neutral: Slate (H = 232) */
+	--rb-slate-50: oklch(0.980 0.0022 232);
+	--rb-slate-100: oklch(0.945 0.0045 232);
+	--rb-slate-200: oklch(0.895 0.0074 232);
+	--rb-slate-300: oklch(0.815 0.0109 232);
+	--rb-slate-400: oklch(0.705 0.0141 232);
+	--rb-slate-500: oklch(0.595 0.0160 232);
+	--rb-slate-600: oklch(0.495 0.0154 232);
+	--rb-slate-700: oklch(0.405 0.0134 232);
+	--rb-slate-800: oklch(0.315 0.0109 232);
+	--rb-slate-900: oklch(0.235 0.0083 232);
+	--rb-slate-950: oklch(0.165 0.0058 232);
+
+	/* Brand Accent: Ocean (H = 205) */
+	--rb-ocean-50: oklch(0.980 0.0188 205);
+	--rb-ocean-100: oklch(0.945 0.0434 205);
+	--rb-ocean-200: oklch(0.895 0.0713 205);
+	--rb-ocean-300: oklch(0.815 0.1054 205);
+	--rb-ocean-400: oklch(0.705 0.1108 205);
+	--rb-ocean-500: oklch(0.595 0.0935 205);
+	--rb-ocean-600: oklch(0.495 0.0778 205);
+	--rb-ocean-700: oklch(0.405 0.0636 205);
+	--rb-ocean-800: oklch(0.315 0.0495 205);
+	--rb-ocean-900: oklch(0.235 0.0369 205);
+	--rb-ocean-950: oklch(0.165 0.0259 205);
+
+	/* Success: Jade (H = 152) */
+	--rb-jade-50: oklch(0.980 0.0287 152);
+	--rb-jade-100: oklch(0.945 0.0691 152);
+	--rb-jade-200: oklch(0.895 0.1216 152);
+	--rb-jade-300: oklch(0.815 0.1624 152);
+	--rb-jade-400: oklch(0.705 0.1706 152);
+	--rb-jade-500: oklch(0.595 0.1440 152);
+	--rb-jade-600: oklch(0.495 0.1198 152);
+	--rb-jade-700: oklch(0.405 0.0980 152);
+	--rb-jade-800: oklch(0.315 0.0762 152);
+	--rb-jade-900: oklch(0.235 0.0568 152);
+	--rb-jade-950: oklch(0.165 0.0399 152);
+
+	/* Warning: Amber (H = 75) */
+	--rb-amber-50: oklch(0.980 0.0147 75);
+	--rb-amber-100: oklch(0.945 0.0342 75);
+	--rb-amber-200: oklch(0.895 0.0569 75);
+	--rb-amber-300: oklch(0.815 0.1234 75);
+	--rb-amber-400: oklch(0.705 0.1368 75);
+	--rb-amber-500: oklch(0.595 0.1155 75);
+	--rb-amber-600: oklch(0.495 0.0961 75);
+	--rb-amber-700: oklch(0.405 0.0786 75);
+	--rb-amber-800: oklch(0.315 0.0611 75);
+	--rb-amber-900: oklch(0.235 0.0456 75);
+	--rb-amber-950: oklch(0.165 0.0320 75);
+
+	/* Danger: Crimson (H = 18) */
+	--rb-crimson-50: oklch(0.980 0.0089 18);
+	--rb-crimson-100: oklch(0.945 0.0210 18);
+	--rb-crimson-200: oklch(0.895 0.0356 18);
+	--rb-crimson-300: oklch(0.815 0.0792 18);
+	--rb-crimson-400: oklch(0.705 0.1729 18);
+	--rb-crimson-500: oklch(0.595 0.2193 18);
+	--rb-crimson-600: oklch(0.495 0.1824 18);
+	--rb-crimson-700: oklch(0.405 0.1492 18);
+	--rb-crimson-800: oklch(0.315 0.1161 18);
+	--rb-crimson-900: oklch(0.235 0.0866 18);
+	--rb-crimson-950: oklch(0.165 0.0608 18);
+
+	/* Info / Card Gradient End: Indigo (H = 258) */
+	--rb-indigo-50: oklch(0.980 0.0087 258);
+	--rb-indigo-100: oklch(0.945 0.0202 258);
+	--rb-indigo-200: oklch(0.895 0.0332 258);
+	--rb-indigo-300: oklch(0.815 0.0707 258);
+	--rb-indigo-400: oklch(0.705 0.1429 258);
+	--rb-indigo-500: oklch(0.595 0.2027 258);
+	--rb-indigo-600: oklch(0.495 0.1686 258);
+	--rb-indigo-700: oklch(0.405 0.1379 258);
+	--rb-indigo-800: oklch(0.315 0.1073 258);
+	--rb-indigo-900: oklch(0.235 0.0800 258);
+	--rb-indigo-950: oklch(0.165 0.0562 258);
+
+	/* ======================================================================
+	   Tier 2: Semantic Role Tokens
+	   ====================================================================== */
+	--rb-color-white: var(--rb-white);
+
+	/* Surfaces */
+	--rb-color-bg-canvas: var(--rb-slate-50);
+	--rb-color-bg-surface: var(--rb-white);
+	--rb-color-bg-surface-alt: var(--rb-slate-100);
+	--rb-color-bg-sunken: var(--rb-slate-100);
+	--rb-color-bg-hover: var(--rb-slate-100);
+
+	/* Text */
+	--rb-color-text-primary: var(--rb-slate-900);
+	--rb-color-text-secondary: var(--rb-slate-700);
+	--rb-color-text-muted: var(--rb-slate-600);
+	--rb-color-text-on-accent: var(--rb-white);
+
+	/* Borders */
+	--rb-color-border-subtle: var(--rb-slate-200);
+	--rb-color-border-default: var(--rb-slate-300);
+	--rb-color-border-control: var(--rb-slate-500);
+
+	/* Accent (Ocean) */
+	--rb-color-accent-subtle: var(--rb-ocean-50);
+	--rb-color-accent-border: var(--rb-ocean-200);
+	--rb-color-accent-solid: var(--rb-ocean-700);
+	--rb-color-accent-solid-hover: var(--rb-ocean-800);
+	--rb-color-accent-text: var(--rb-ocean-700);
+	--rb-color-accent-tint-soft: oklch(0.405 0.0636 205 / 0.08);
+
+	/* Bank Card Surface Gradient */
+	--rb-color-card-grad-start: var(--rb-ocean-900);
+	--rb-color-card-grad-end: var(--rb-indigo-900);
+	--rb-color-card-text: var(--rb-white);
+	--rb-color-card-text-muted: var(--rb-ocean-200);
+	--rb-color-card-border: var(--rb-ocean-700);
+	--rb-color-card-overlay: oklch(1 0 0 / 0.12);
+	--rb-color-card-overlay-hover: oklch(1 0 0 / 0.22);
+	--rb-color-card-divider: oklch(1 0 0 / 0.16);
+
+	/* Status: Success (Jade) */
+	--rb-color-success-subtle: var(--rb-jade-50);
+	--rb-color-success-border: var(--rb-jade-200);
+	--rb-color-success-solid: var(--rb-jade-700);
+	--rb-color-success-text: var(--rb-jade-700);
+
+	/* Status: Warning (Amber) */
+	--rb-color-warning-subtle: var(--rb-amber-50);
+	--rb-color-warning-border: var(--rb-amber-200);
+	--rb-color-warning-solid: var(--rb-amber-700);
+	--rb-color-warning-text: var(--rb-amber-700);
+
+	/* Status: Danger (Crimson) */
+	--rb-color-danger-subtle: var(--rb-crimson-50);
+	--rb-color-danger-border: var(--rb-crimson-200);
+	--rb-color-danger-solid: var(--rb-crimson-700);
+	--rb-color-danger-text: var(--rb-crimson-700);
+
+	/* Status: Info (Indigo) */
+	--rb-color-info-subtle: var(--rb-indigo-50);
+	--rb-color-info-border: var(--rb-indigo-200);
+	--rb-color-info-solid: var(--rb-indigo-700);
+	--rb-color-info-text: var(--rb-indigo-700);
+
+	/* Code & Preview */
+	--rb-color-code-bg: var(--rb-slate-900);
+	--rb-color-code-text: var(--rb-slate-100);
+	--rb-color-preview-canvas: var(--rb-ocean-100);
+
+	/* Elevation & Focus */
+	--rb-color-shadow-sm: 0 1px 2px oklch(0.165 0.0058 232 / 0.06);
+	--rb-color-shadow-md: 0 6px 18px oklch(0.165 0.0058 232 / 0.10);
+	--rb-color-shadow-card: 0 10px 26px oklch(0.165 0.0369 205 / 0.22);
+	--rb-color-focus-ring: 0 0 0 3px oklch(0.405 0.0636 205 / 0.24);
+
+	/* Typography & Layout Scale */
+	--rb-font-sans: 'Vazirmatn', 'Peyda', 'peyda', Tahoma, system-ui, -apple-system, 'Segoe UI', sans-serif;
+	--rb-font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+	--rb-radius-sm: 8px;
+	--rb-radius-md: 12px;
+	--rb-radius-lg: 16px;
+	--rb-radius-pill: 999px;
+}
